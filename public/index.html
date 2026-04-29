@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Mushroom Forge</title>
+    <meta name="theme-color" content="#10172a" />
+    <meta name="description" content="Mushroom Forge — fantasy idle RPG в Telegram: гриб, питомцы, арена, подземелья, артефакты и прогресс с друзьями." />
+    <meta property="og:title" content="Mushroom Forge" />
+    <meta property="og:description" content="Новая магия грибного мира — скоро или уже в Telegram." />
+    <meta property="og:image" content="/assets/main-visual-new.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mushroom Forge" />
+    <meta name="twitter:description" content="Idle RPG с грибом, питомцами, ареной и подземельями в Telegram." />
+    <meta name="twitter:image" content="/assets/main-visual-new.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="backdrop-orbs" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="app-shell bg-moon-glade" id="app-shell">
+      <header class="topbar card">
+        <div class="brand-block">
+          <img src="/assets/logo-new.png" class="logo" alt="Mushroom Forge" />
+          <div>
+            <p class="eyebrow">Telegram Mini App</p>
+            <h1>Mushroom Forge</h1>
+            <p class="muted" id="user-line">Загрузка игрока…</p>
+          </div>
+        </div>
+        <div class="topbar-actions"><button class="ghost-btn role-shortcut role-hidden" id="moderation-shortcut">Панель модератора</button><button class="ghost-btn role-shortcut role-hidden" id="admin-shortcut">Панель админа</button><button class="ghost-btn" id="audio-toggle">Звук: выкл</button><button class="ghost-btn" id="sync-btn">Синхр.</button></div>
+      </header>
+
+      <section class="hero card brand-hero">
+        <div>
+          <span class="badge" id="level-badge">Уровень 1</span>
+          <h2>Новая магия грибного мира</h2>
+          <p class="muted">Idle RPG для Telegram с новым визуальным стилем: прокачивай гриб, собирай питомцев, штурмуй подземелья, сражайся на арене и собирай редкие артефакты. Интерфейс стал чище, ярче и удобнее для игры одной рукой.</p>
+          <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+          <div class="hero-subline"><span id="xp-text">XP 0 / 0</span><span id="rank-text">Ранг —</span></div>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+      </section>
+
+      <section class="premium-strip card">
+        <div class="section-head compact"><div><p class="eyebrow">Активный билд</p><h3>Синергия скинов и мутаций</h3></div><span class="muted" id="premium-count">0 активных бонусов</span></div>
+        <div class="premium-badges" id="premium-badges"></div>
+      </section>
+
+      <button class="scene-menu-toggle ghost-btn" id="scene-menu-toggle" type="button">☰ Разделы</button>
+      <div class="scene-menu-drawer" id="scene-menu-drawer">
+        <div class="card scene-menu-card">
+          <div class="section-head compact"><div><p class="eyebrow">Навигация</p><h3>Разделы игры</h3></div><button class="ghost-btn" id="scene-menu-close" type="button">✕</button></div>
+          <div class="scene-menu-list" id="scene-menu-list"></div>
+        </div>
+      </div>
+      <div class="tab-groups card" id="tab-groups">
+        <button class="tab-group-btn active" data-tab-group="core">Основное</button>
+        <button class="tab-group-btn" data-tab-group="combat">Бой</button>
+        <button class="tab-group-btn" data-tab-group="collection">Коллекция</button>
+        <button class="tab-group-btn" data-tab-group="social">Социал</button>
+        <button class="tab-group-btn" data-tab-group="service">Сервис</button>
+      </div>
+      <nav class="tabs card">
+        <button class="tab-btn active" data-tab="farm" data-group="core">Ферма</button>
+        <button class="tab-btn" data-tab="talents" data-group="core">Таланты</button>
+        <button class="tab-btn" data-tab="mutations" data-group="collection"><img class="tab-icon-img" src="/assets/icon-artifacts.svg" alt="" />Мутации</button>
+        <button class="tab-btn" data-tab="pets" data-group="collection"><img class="tab-icon-img" src="/assets/icon-pets.svg" alt="" />Питомцы</button>
+        <button class="tab-btn" data-tab="arena" data-group="combat"><img class="tab-icon-img" src="/assets/icon-arena.svg" alt="" />Арена</button>
+        <button class="tab-btn" data-tab="dungeons" data-group="combat"><img class="tab-icon-img" src="/assets/icon-dungeons.svg" alt="" />Подземелья</button>
+        <button class="tab-btn" data-tab="chests" data-group="collection">Сундуки</button>
+        <button class="tab-btn" data-tab="shop" data-group="service">Магазин</button>
+        <button class="tab-btn" data-tab="tasks" data-group="core">Задания</button>
+        <button class="tab-btn" data-tab="news" data-group="service">Статьи</button>
+        <button class="tab-btn" data-tab="chat" data-group="social">Чат <span class="nav-badge hidden" id="chat-tab-badge">0</span></button>
+        <button class="tab-btn role-hidden" data-tab="moderation" data-group="service" id="moderation-tab-btn">Модерация <span class="nav-badge hidden" id="moderation-tab-badge">0</span></button>
+        <button class="tab-btn role-hidden" data-tab="admin" data-group="service" id="admin-tab-btn">Админ</button>
+        <button class="tab-btn" data-tab="leaderboard" data-group="social">Лидерборд</button>
+        <button class="tab-btn" data-tab="profile" data-group="service">Профиль</button>
+      </nav>
+      <button class="ghost-btn panel-close hidden" id="panel-close" type="button">← На поляну</button>
+
+      <main class="layout">
+        <section class="tab-panel active" id="tab-farm">
+          <div class="two-col-grid">
+            <div class="card mushroom-zone">
+              <div class="mushroom-stage" id="mushroom-stage">Стадия роста 1</div>
+              <div class="mushroom-visual-layout">
+                <div class="mushroom-play-area">
+                  <button class="mushroom-button" id="mushroom-btn">
+                    <span class="mushroom-aura"></span><span class="mushroom-shadow"></span><span class="mushroom-stem"></span><span class="mushroom-cap"></span><span class="mushroom-dots"></span><span class="mushroom-ring"></span>
+                  </button>
+                  <div class="active-pet-orbit" id="active-pet-orbit" title="Активный питомец"></div>
+                  <div class="click-feedback" id="click-feedback"></div>
+                </div>
+                <div class="mushroom-preview-card">
+                  <div class="section-head compact"><div><p class="eyebrow">Внешний вид</p><h3>Текущий образ гриба</h3></div><span class="muted" id="mushroom-preview-name">Лесной росток</span></div>
+                  <div class="mushroom-preview-frame"><img id="mushroom-preview-image" src="/assets/mushroom-base.png" alt="Текущий образ гриба" /></div>
+                  <div class="equipped-cosmetics" id="equipped-cosmetics"></div>
+                </div>
+              </div>
+              <div class="farm-actions"><button class="cta-btn" id="daily-btn">Ежедневный бонус</button><button class="ghost-btn" id="refresh-btn">Обновить сейчас</button></div>
+              <div class="mini-grid" id="farm-compact-stats"></div>
+            </div>
+            <div class="card upgrades-zone">
+              <div class="section-head"><div><p class="eyebrow">Прокачка</p><h3>Улучшения мицелия</h3></div><span class="muted" id="upgrade-discount-text"></span></div>
+              <div class="stack-list" id="upgrade-list"></div>
+            </div>
+          </div>
+        </section>
+
+
+        <section class="tab-panel" id="tab-talents">
+          <div class="card">
+            <div class="section-head"><div><p class="eyebrow">Дерево прокачки</p><h3>3 ветки талантов</h3></div><span class="muted" id="talent-summary"></span></div>
+            <div class="muted small">Очки талантов даются за рост уровня. Каждая ветка усиливает отдельный стиль игры: пассив, клики или burst через крит и комбо.</div>
+            <div class="talent-branches" id="talent-branches"></div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-mutations">
+          <div class="card">
+            <div class="section-head"><div><p class="eyebrow">Система билдов</p><h3>5 слотов, уровни и звёздный ранг</h3></div><span class="muted" id="mutation-summary"></span></div>
+            <div class="mutation-filter-row">
+              <input class="input" id="mutation-search" type="text" placeholder="Поиск по названию, эффекту, навыку или бонусу" />
+              <select class="input" id="mutation-slot-filter"><option value="all">Все слоты</option><option value="hat">Шляпка</option><option value="color">Цвет</option><option value="stem">Ножка</option><option value="scent">Запах</option><option value="premium">Артефакт</option></select>
+              <select class="input" id="mutation-effect-filter"><option value="all">Все эффекты</option></select>
+              <select class="input" id="mutation-rarity-filter"><option value="all">Все редкости</option><option value="common">Common</option><option value="rare">Rare</option><option value="epic">Epic</option><option value="legendary">Legendary</option><option value="mythic">Mythic</option></select>
+              <select class="input" id="mutation-source-filter"><option value="all">Все источники</option><option value="meadow">Поляна</option><option value="chest">Сундуки</option><option value="astral">Лунные сундуки</option><option value="event">События</option></select>
+              <select class="input" id="mutation-sort-filter"><option value="rarity">Сортировка: редкость</option><option value="owned">Сначала полученные</option><option value="power">Сила бонуса</option><option value="source">По источнику</option><option value="slot">По слоту</option><option value="name">По названию</option></select>
+            </div>
+            <div class="quick-filter-row" id="mutation-slot-quick-filters"></div><div class="quick-filter-row" id="mutation-quick-filters"></div><div class="quick-filter-row" id="mutation-state-quick-filters"></div>
+            <div class="muted small" id="mutation-results-count"></div><div class="muted small">Даже закрытые мутации показывают точные бонусы и будущий визуальный эффект на грибе.</div>
+            <div class="slots-grid" id="mutation-slots"></div>
+            <div class="skill-strip" id="mutation-skills"></div>
+          </div>
+          <div class="card top-gap">
+            <div class="section-head"><div><p class="eyebrow">Крафт дубликатов</p><h3>10 дубликатов = 1 мутация редкостью выше</h3></div></div>
+            <div class="craft-grid" id="craft-grid"></div>
+          </div>
+          <div class="card top-gap">
+            <div class="section-head"><div><p class="eyebrow">Артефакты</p><h3>Премиальный слот</h3></div><span class="muted">Ивенты и Battle Pass</span></div>
+            <div class="artifact-showcase" id="artifact-showcase"></div>
+          </div>
+          <div class="card top-gap">
+            <div class="section-head"><div><p class="eyebrow">Коллекция</p><h3>Все мутации</h3></div></div>
+            <div id="mutation-groups"></div>
+          </div>
+        </section>
+
+
+        <section class="tab-panel" id="tab-pets">
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Коллекция</p><h3>Питомцы и яйца</h3></div><span class="muted" id="pets-summary"></span></div>
+              <div class="muted small">Питомцы вылупляются из яиц, получают 1–4 аффикса и прокачиваются банками спор. Активным может быть только один питомец.</div>
+              <div class="farm-actions top-gap"><button class="cta-btn" id="pet-free-eggs-btn">Получить 3 яйца недели</button><button class="ghost-btn" id="pet-hatch-btn">Открыть яйцо</button></div>
+              <div class="mini-grid top-gap" id="pets-resource-grid"></div>
+              <div class="stack-list top-gap" id="pets-list"></div>
+            </div>
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Скрещивание</p><h3>Наследование редкости и аффиксов</h3></div></div>
+              <div class="muted small">Высокий шанс получить одного из родителей, но возможен и новый питомец, включая редкость выше. Аффиксы родителей наследуются с повышенной вероятностью.</div>
+              <div class="two-col-grid top-gap">
+                <select class="input" id="pet-breed-a"><option value="">Родитель A</option></select>
+                <select class="input" id="pet-breed-b"><option value="">Родитель B</option></select>
+              </div>
+              <div class="farm-actions top-gap"><button class="cta-btn" id="pet-breed-btn">Скрестить</button></div>
+              <div class="section-head top-gap"><div><p class="eyebrow">Аффиксы</p><h3>20 возможных свойств</h3></div></div>
+              <div class="store-grid" id="pet-affix-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-arena">
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Арена</p><h3>Лиговые бои грибов</h3></div><span class="muted" id="arena-summary"></span></div>
+              <div class="muted small">Подбор соперников идёт внутри текущей лиги. Награды растут от Бронзы к Мифику, но число боёв ограничено дневным лимитом.</div>
+              <div class="mini-grid top-gap" id="arena-stat-grid"></div>
+              <div class="arena-stage-box top-gap" id="arena-stage-box"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Класс боевого гриба</p><h3>Меняет стиль боя</h3></div></div>
+              <div class="class-grid" id="arena-class-list"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">PvP-защита</p><h3>Асинхронный защитный билд</h3></div></div>
+              <div class="defense-grid" id="arena-defense-list"></div>
+              <div class="farm-actions top-gap"><button class="cta-btn" id="arena-fight-btn">Начать бой</button><button class="ghost-btn" id="arena-key-fight-btn">Бой за ключ</button><button class="ghost-btn" id="arena-share-btn">Поделиться ареной</button></div>
+              <div class="battle-log top-gap" id="arena-log"></div>
+            </div>
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Лиги</p><h3>Рейтинг и награды</h3></div></div>
+              <div class="stack-list" id="arena-league-list"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">История</p><h3>Последние бои</h3></div></div>
+              <div class="stack-list" id="arena-history"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Защита</p><h3>Нападения на тебя</h3></div></div>
+              <div class="stack-list" id="arena-defense-log"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-dungeons">
+          <div class="two-col-grid dungeon-grid-layout">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Подземелья</p><h3>Походы и прогресс</h3></div><span class="muted" id="dungeon-meta"></span></div>
+              <div class="dungeon-entry-list" id="dungeon-entry-list"></div>
+            </div>
+            <div class="card dungeon-session-card">
+              <div class="section-head"><div><p class="eyebrow">Активный поход</p><h3 id="dungeon-session-title">Нет активного похода</h3></div><button class="ghost-btn danger" id="abandon-dungeon-btn">Покинуть</button></div>
+              <div id="dungeon-session-wrap"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-chests">
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Трофеи</p><h3>Сундуки двух линий</h3></div></div>
+              <div class="store-grid" id="chests-list"></div>
+            </div>
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Содержимое</p><h3>Уникальные мутации из сундуков</h3></div></div>
+              <div id="chest-rewards-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-shop">
+          <div class="card shop-block premium-showcase-card">
+            <div class="premium-showcase-art"><img src="/assets/main-visual-new.png" alt="Премиальная косметика" /></div>
+            <div class="premium-showcase-copy">
+              <div class="section-head"><div><p class="eyebrow">Кастомизация</p><h3>Настраивай внешний вид гриба</h3></div><span class="muted">Премиум даёт только мягкие бонусы</span></div>
+              <p class="muted">Новые скины, шляпки, ауры и фоны теперь показываются прямо в магазине. Активируй любимый образ и собери собственный стиль без сильного перекоса в сторону pay-to-win.</p>
+              <div class="shop-preview-inline">
+                <div class="shop-preview-frame"><img id="shop-preview-image" src="/assets/mushroom-base.png" alt="Предпросмотр косметики" /></div>
+                <div class="shop-preview-copy"><strong id="shop-preview-title">Лесной росток</strong><span id="shop-preview-text">Выбери или надень косметику, чтобы обновить внешний вид гриба.</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="card shop-block"><div class="section-head"><div><p class="eyebrow">Telegram Stars</p><h3>Паки, бусты и ключи</h3></div></div><div class="store-grid" id="stars-store"></div></div>
+          <div class="card shop-block top-gap"><div class="section-head"><div><p class="eyebrow">Премиум</p><h3>Скины с бонусами</h3></div></div><div class="store-grid" id="premium-store"></div></div>
+          <div class="card shop-block top-gap"><div class="section-head"><div><p class="eyebrow">Артефакты</p><h3>Будущие события</h3></div><span class="muted">Премиальный слот открывается через ивенты</span></div><div class="event-artifacts-note" id="event-artifacts-note"></div></div>
+          <div class="card shop-block top-gap"><div class="section-head"><div><p class="eyebrow">За споры</p><h3>Обычная косметика</h3></div><span class="muted">Теперь открывается по очкам, уровням и tier-порогам</span></div><div class="store-grid" id="cosmetics-store"></div></div>
+        </section>
+
+
+        <section class="tab-panel" id="tab-tasks">
+          <div class="card">
+            <div class="section-head"><div><p class="eyebrow">Premium Battle Pass</p><h3>Споровый Карнавал</h3></div><span class="muted" id="battle-pass-summary"></span></div>
+            <div class="battle-pass-card" id="battle-pass-card"></div>
+          </div>
+          <div class="two-col-grid top-gap">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Неделя</p><h3>Еженедельные задачи</h3></div><span class="muted" id="weekly-summary"></span></div>
+              <div id="weekly-milestones"></div>
+              <div class="stack-list top-gap" id="weekly-tasks"></div>
+            </div>
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Рефералы</p><h3>Приглашай грибников</h3></div><span class="muted" id="referral-summary"></span></div>
+              <div id="referral-box"></div>
+              <div class="stack-list top-gap" id="referral-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-chat">
+          <div class="chat-layout">
+            <div class="card chat-sidebar">
+              <div class="section-head"><div><p class="eyebrow">Каналы</p><h3>Переключение чата</h3></div></div>
+              <div class="chat-channel-list" id="chat-channel-list"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Личные сообщения</p><h3>Игроки</h3></div><span class="muted" id="chat-role-pill">Роль: игрок</span></div>
+              <input class="input" id="chat-user-search" type="text" placeholder="Найти игрока по имени или @username" />
+              <div class="chat-user-search-results" id="chat-user-search-results"></div>
+              <div class="chat-thread-list top-gap" id="chat-thread-list"></div>
+            </div>
+            <div class="card chat-main">
+              <div class="section-head"><div><p class="eyebrow">Синхронизированный чат</p><h3 id="chat-title">Общий канал</h3></div><span class="muted" id="chat-subtitle">Сообщения приходят сразу, без ручного обновления</span></div>
+              <div class="reply-preview hidden" id="chat-reply-preview"><div><strong id="chat-reply-author">Ответ</strong><p id="chat-reply-text"></p></div><button class="ghost-btn" id="chat-reply-cancel">Отмена</button></div>
+              <div class="chat-message-list" id="chat-message-list"></div>
+              <div class="chat-compose">
+                <textarea class="input chat-textarea" id="chat-message-input" placeholder="Напиши сообщение игрокам..." maxlength="280"></textarea>
+                <button class="cta-btn" id="chat-send-btn">Отправить</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-moderation">
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Панель модератора</p><h3>Последние сообщения</h3></div><span class="muted" id="moderation-summary">—</span></div>
+              <input class="input" id="moderation-user-search" type="text" placeholder="Поиск игрока по имени, ID или @тегу" />
+              <div class="moderation-message-list" id="moderation-message-list"></div>
+              <div class="pager-row" id="moderation-message-pager"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Жалобы</p><h3>Очередь на разбор</h3></div><span class="muted" id="report-summary">—</span></div>
+              <div class="moderation-report-list" id="moderation-report-list"></div>
+              <div class="pager-row" id="moderation-report-pager"></div>
+            </div>
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Игроки</p><h3>Ограничения и статусы</h3></div></div>
+              <div class="moderation-user-list" id="moderation-user-list"></div>
+              <div class="pager-row" id="moderation-user-pager"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Логи</p><h3>История модерации</h3></div></div>
+              <input class="input" id="moderation-log-search" type="text" placeholder="Поиск по модератору: имя, ID или @тег" />
+              <div class="moderation-log-list" id="moderation-log-list"></div>
+              <div class="pager-row" id="moderation-log-pager"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-admin">
+          <div class="two-col-grid">
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Админ-панель</p><h3>Назначение ролей</h3></div><span class="muted" id="admin-summary">—</span></div>
+              <input class="input" id="admin-user-search" type="text" placeholder="Поиск игрока по имени, ID или @тегу" />
+              <div class="admin-user-list" id="admin-user-list"></div>
+              <div class="pager-row" id="admin-user-pager"></div>
+            </div>
+            <div class="card">
+              <div class="section-head"><div><p class="eyebrow">Мой аккаунт</p><h3>Бесплатные выдачи для администратора</h3></div></div>
+              <div class="admin-account-box" id="admin-account-box"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Быстрые выдачи</p><h3>Ключи и покупки</h3></div></div>
+              <div class="admin-grant-list" id="admin-grant-list"></div>
+              <div class="section-head top-gap compact"><div><p class="eyebrow">Права</p><h3>Что может каждая роль</h3></div></div>
+              <div class="rule-list">
+                <div><strong>Игрок</strong><p class="muted">Каналы, личные сообщения, ответы и непрочитанные бейджи.</p></div>
+                <div><strong>Модератор</strong><p class="muted">Удаление сообщений, мут/размут, разбор жалоб и логи модерации.</p></div>
+                <div><strong>Администратор</strong><p class="muted">Все права модератора + назначение модераторов, бан/разбан и бесплатные выдачи на свой аккаунт.</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-news"><div class="news-grid" id="news-list"></div></section>
+
+        <section class="tab-panel" id="tab-leaderboard">
+          <div class="two-col-grid"><div class="card"><div class="section-head"><div><p class="eyebrow">Рейтинг</p><h3>Очки грибника</h3></div><span class="muted" id="leaderboard-user-rank"></span></div><div class="leaderboard-list" id="leaderboard-list"></div></div>
+          <div class="card"><div class="section-head"><div><p class="eyebrow">Подсказки</p><h3>Как усиливать билд</h3></div></div><ul class="rule-list"><li>Грибная поляна лучше для прямого фарма мутаций.</li><li>Грибница нужна, чтобы собирать сундуки и охотиться за chest-only мутациями.</li><li>Дубликаты не пропадают: они идут в крафт следующей редкости.</li></ul></div></div>
+        </section>
+
+        <section class="tab-panel" id="tab-profile">
+          <div class="two-col-grid profile-layout"><div class="card"><div class="section-head"><div><p class="eyebrow">Игрок</p><h3>Прогресс и активный билд</h3></div></div><div class="profile-list" id="profile-list"></div></div>
+          <div class="card"><div class="section-head"><div><p class="eyebrow">Очки</p><h3>Рейтинг и прогресс</h3></div></div><div class="profile-list" id="points-summary"></div><p class="muted">Очки — главный показатель силы аккаунта. Они растут от активной игры, пассива и подземелий и используются как прогресс-маркер магазина и рейтинга. Дерево талантов помогает тонко настраивать темп развития и стиль билда.</p></div></div>
+          <div class="card top-gap"><div class="section-head"><div><p class="eyebrow">История</p><h3>Последние операции</h3></div></div><div class="history-list" id="transactions-list"></div></div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal" id="article-modal"><div class="card modal-card"><button class="modal-close" id="article-close">×</button><div class="meta-row"><span class="tag-chip" id="article-tag"></span></div><h2 id="article-title"></h2><div class="article-content" id="article-content"></div></div></div>
+    <div class="modal" id="dungeon-reward-modal"><div class="card modal-card reward-modal-card"><button class="modal-close" id="dungeon-reward-close">×</button><div class="meta-row"><span class="tag-chip" id="dungeon-reward-tag">Награды</span></div><h2 id="dungeon-reward-title"></h2><div class="reward-modal-list" id="dungeon-reward-list"></div></div></div>
+    <div class="modal" id="info-modal"><div class="card modal-card info-modal-card"><button class="modal-close" id="info-close">×</button><div class="meta-row"><span class="tag-chip" id="info-tag">Шансы</span></div><h2 id="info-title"></h2><p class="muted" id="info-subtitle"></p><div class="reward-modal-list" id="info-list"></div></div></div>
+    <div class="toast" id="toast"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

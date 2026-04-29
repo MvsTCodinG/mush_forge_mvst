@@ -1,0 +1,1551 @@
+{
+  "ids": {
+    "transaction": 14,
+    "withdrawRequest": 0,
+    "purchase": 1,
+    "article": 0,
+    "message": 0,
+    "report": 0,
+    "moderationLog": 0
+  },
+  "users": {
+    "1": {
+      "telegram_id": 1,
+      "username": "tester",
+      "first_name": "Грибник",
+      "photo_url": "",
+      "level": 1,
+      "xp": 0,
+      "spores": 30,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 0,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-26T12:20:33.538Z",
+      "last_passive_claim_at": "2026-04-26T12:20:33.538Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 0,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-26T12:20:33.538Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 0,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": "2026-04-26",
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 2,
+      "active_pet_id": "pet_mofql3vo_d3q57pz",
+      "last_pet_free_claim_week": "2026-04-20"
+    },
+    "111222": {
+      "telegram_id": 111222,
+      "username": "secure",
+      "first_name": "Secure",
+      "photo_url": "",
+      "level": 1,
+      "xp": 0,
+      "spores": 30,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 0,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-27T11:08:55.181Z",
+      "last_passive_claim_at": "2026-04-27T11:08:55.181Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 0,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-27T11:08:55.181Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 0,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": null,
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 0,
+      "active_pet_id": null,
+      "last_pet_free_claim_week": null
+    },
+    "424242": {
+      "telegram_id": 424242,
+      "username": "test",
+      "first_name": "Тест",
+      "photo_url": "",
+      "level": 1,
+      "xp": 0,
+      "spores": 30,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 0,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-27T11:08:21.271Z",
+      "last_passive_claim_at": "2026-04-27T11:08:21.271Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 0,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-27T11:08:21.271Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 0,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": null,
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 0,
+      "active_pet_id": null,
+      "last_pet_free_claim_week": null
+    },
+    "555666": {
+      "telegram_id": 555666,
+      "username": "runtime",
+      "first_name": "Runtime",
+      "photo_url": "",
+      "level": 1,
+      "xp": 0,
+      "spores": 30,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 0,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-27T11:09:40.113Z",
+      "last_passive_claim_at": "2026-04-27T11:09:40.113Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 0,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-27T11:09:40.113Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 0,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": "2026-04-27",
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 0,
+      "active_pet_id": null,
+      "last_pet_free_claim_week": null
+    },
+    "777001": {
+      "telegram_id": 777001,
+      "username": "arena",
+      "first_name": "ArenaTester",
+      "photo_url": "",
+      "level": 8,
+      "xp": 0,
+      "spores": 1231,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 231,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-27T10:33:28.628Z",
+      "last_passive_claim_at": "2026-04-27T10:33:28.628Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 231,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-27T10:33:28.628Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 1,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": "2026-04-27",
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 0,
+      "active_pet_id": null,
+      "last_pet_free_claim_week": null
+    },
+    "888001": {
+      "telegram_id": 888001,
+      "username": "alpha",
+      "first_name": "Альфа",
+      "photo_url": "",
+      "level": 8,
+      "xp": 0,
+      "spores": 1231,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 231,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-27T10:34:20.869Z",
+      "last_passive_claim_at": "2026-04-27T10:34:20.869Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 231,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-27T10:34:20.869Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 1,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": "2026-04-27",
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 0,
+      "active_pet_id": null,
+      "last_pet_free_claim_week": null
+    },
+    "888002": {
+      "telegram_id": 888002,
+      "username": "beta",
+      "first_name": "Бета",
+      "photo_url": "",
+      "level": 8,
+      "xp": 0,
+      "spores": 1000,
+      "astrals": 0,
+      "reward_spores": 0,
+      "points": 0,
+      "streak": 0,
+      "last_daily_at": null,
+      "last_active_at": "2026-04-27T10:34:20.869Z",
+      "last_passive_claim_at": "2026-04-27T10:34:20.869Z",
+      "total_clicks": 0,
+      "total_spent": 0,
+      "total_earned": 0,
+      "bonus_talent_points": 0,
+      "wheel_free_spins": 0,
+      "wheel_tickets": 0,
+      "last_wheel_refresh_at": "2026-04-27T10:34:20.869Z",
+      "active_boost_click_until": null,
+      "active_boost_passive_until": null,
+      "active_skin": "forest-sprout",
+      "active_hat": "none",
+      "active_aura": "none",
+      "active_background": "moon-glade",
+      "active_trail": "spore-dust",
+      "active_mutation_hat": "hat-razor-cap",
+      "active_mutation_color": null,
+      "active_mutation_stem": null,
+      "active_mutation_scent": null,
+      "active_mutation_premium": null,
+      "dungeon_keys": 0,
+      "meadow_runs_used": 0,
+      "mycelium_runs_used": 0,
+      "dungeon_runs_used": 0,
+      "last_dungeon_day": null,
+      "referred_by": null,
+      "referral_registered_at": null,
+      "referral_reward_paid": false,
+      "referral_completed_at": null,
+      "pet_spore_jars": 0,
+      "pet_eggs": 0,
+      "active_pet_id": null,
+      "last_pet_free_claim_week": null
+    }
+  },
+  "userUpgrades": {
+    "1": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    },
+    "111222": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    },
+    "424242": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    },
+    "555666": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    },
+    "777001": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    },
+    "888001": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    },
+    "888002": {
+      "capillary-roots": 0,
+      "spore-farm": 0,
+      "moon-lamp": 0,
+      "forest-lab": 0,
+      "dew-condensers": 0,
+      "mycelium-network": 0,
+      "royal-greenhouse": 0,
+      "alchemist-press": 0,
+      "spore-reactor": 0
+    }
+  },
+  "userCosmetics": {
+    "1": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-26T12:20:33.538Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-26T12:20:33.538Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-26T12:20:33.538Z"
+      }
+    ],
+    "111222": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-27T11:08:55.181Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-27T11:08:55.181Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-27T11:08:55.181Z"
+      }
+    ],
+    "424242": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-27T11:08:21.271Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-27T11:08:21.271Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-27T11:08:21.271Z"
+      }
+    ],
+    "555666": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-27T11:09:40.113Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-27T11:09:40.113Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-27T11:09:40.113Z"
+      }
+    ],
+    "777001": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-27T10:33:28.628Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-27T10:33:28.628Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-27T10:33:28.628Z"
+      }
+    ],
+    "888001": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-27T10:34:20.869Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-27T10:34:20.869Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-27T10:34:20.869Z"
+      }
+    ],
+    "888002": [
+      {
+        "item_key": "forest-sprout",
+        "category": "skin",
+        "purchased_at": "2026-04-27T10:34:20.869Z"
+      },
+      {
+        "item_key": "moon-glade",
+        "category": "background",
+        "purchased_at": "2026-04-27T10:34:20.869Z"
+      },
+      {
+        "item_key": "spore-dust",
+        "category": "trail",
+        "purchased_at": "2026-04-27T10:34:20.869Z"
+      }
+    ]
+  },
+  "userMutations": {
+    "1": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-26T12:20:33.538Z"
+      }
+    ],
+    "111222": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-27T11:08:55.181Z"
+      }
+    ],
+    "424242": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-27T11:08:21.271Z"
+      }
+    ],
+    "555666": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-27T11:09:40.113Z"
+      }
+    ],
+    "777001": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-27T10:33:28.628Z"
+      }
+    ],
+    "888001": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-27T10:34:20.869Z"
+      }
+    ],
+    "888002": [
+      {
+        "mutation_key": "hat-razor-cap",
+        "slot": "hat",
+        "source": "starter",
+        "acquired_at": "2026-04-27T10:34:20.869Z"
+      }
+    ]
+  },
+  "userMutationInventory": {
+    "1": {
+      "hat-razor-cap": 1
+    },
+    "111222": {
+      "hat-razor-cap": 1
+    },
+    "424242": {
+      "hat-razor-cap": 1
+    },
+    "555666": {
+      "hat-razor-cap": 1
+    },
+    "777001": {
+      "hat-razor-cap": 1
+    },
+    "888001": {
+      "hat-razor-cap": 1
+    },
+    "888002": {
+      "hat-razor-cap": 1
+    }
+  },
+  "userMutationProgress": {
+    "1": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    },
+    "111222": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    },
+    "424242": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    },
+    "555666": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    },
+    "777001": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    },
+    "888001": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    },
+    "888002": {
+      "hat-razor-cap": {
+        "level": 1,
+        "stars": 0
+      }
+    }
+  },
+  "userTalents": {
+    "1": {},
+    "111222": {},
+    "424242": {},
+    "555666": {},
+    "777001": {},
+    "888001": {},
+    "888002": {}
+  },
+  "userChests": {
+    "1": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    },
+    "111222": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    },
+    "424242": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    },
+    "555666": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    },
+    "777001": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    },
+    "888001": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    },
+    "888002": {
+      "mycelium-cache": 0,
+      "mycelium-chest": 0,
+      "elder-mycelium-chest": 0,
+      "astral-casket": 0,
+      "celestial-vault": 0
+    }
+  },
+  "userDungeonProgress": {
+    "1": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    },
+    "111222": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    },
+    "424242": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    },
+    "555666": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    },
+    "777001": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    },
+    "888001": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    },
+    "888002": {
+      "animal_glade_highest_tier": 0,
+      "animal_glade_completions": 0,
+      "fungal_meadow_highest_tier": 0,
+      "fungal_meadow_completions": 0,
+      "mycelium_highest_tier": 0,
+      "mycelium_completions": 0,
+      "mycelium_unlocked": true
+    }
+  },
+  "userPity": {
+    "1": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    },
+    "111222": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    },
+    "424242": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    },
+    "555666": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    },
+    "777001": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    },
+    "888001": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    },
+    "888002": {
+      "meadowEpicMisses": 0,
+      "meadowLegendaryMisses": 0,
+      "chestEpicMisses": 0,
+      "chestLegendaryMisses": 0,
+      "astralLegendaryMisses": 0,
+      "astralMythicMisses": 0
+    }
+  },
+  "userWeekly": {
+    "1": {
+      "weekKey": "2026-04-20",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "111222": {
+      "weekKey": "",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "424242": {
+      "weekKey": "",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "555666": {
+      "weekKey": "2026-04-27",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "777001": {
+      "weekKey": "2026-04-27",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "888001": {
+      "weekKey": "2026-04-27",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "888002": {
+      "weekKey": "",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    },
+    "null": {
+      "weekKey": "2026-04-27",
+      "progress": {},
+      "taskClaims": {},
+      "milestoneClaims": {}
+    }
+  },
+  "userPets": {
+    "1": [
+      {
+        "id": "pet_mofql3vo_d3q57pz",
+        "petKey": "glow-moth",
+        "level": 1,
+        "affixes": [
+          "careful",
+          "plump",
+          "mystic",
+          "burrowing"
+        ],
+        "acquired_at": "2026-04-26T12:20:33.636Z",
+        "source": "egg"
+      }
+    ],
+    "111222": [],
+    "424242": [],
+    "555666": [],
+    "777001": [],
+    "888001": [],
+    "888002": []
+  },
+  "userPetState": {
+    "1": {
+      "lastAnimalTier": 0
+    },
+    "111222": {
+      "lastAnimalTier": 0
+    },
+    "424242": {
+      "lastAnimalTier": 0
+    },
+    "555666": {
+      "lastAnimalTier": 0
+    },
+    "777001": {
+      "lastAnimalTier": 0
+    },
+    "888001": {
+      "lastAnimalTier": 0
+    },
+    "888002": {
+      "lastAnimalTier": 0
+    }
+  },
+  "userChatState": {
+    "1": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    },
+    "111222": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    },
+    "424242": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    },
+    "555666": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    },
+    "777001": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    },
+    "888001": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    },
+    "888002": {
+      "channelSeen": {
+        "general": 0,
+        "qa": 0,
+        "game": 0
+      },
+      "dmSeen": {}
+    }
+  },
+  "userRoles": {},
+  "chatRestrictions": {},
+  "chatReports": [],
+  "moderationLogs": [],
+  "dungeonSessions": {},
+  "transactions": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "type": "pet_free_eggs",
+      "amount": 0,
+      "meta_json": "{\"eggs\":3,\"weekKey\":\"2026-04-20\"}",
+      "created_at": "2026-04-26T12:20:33.631Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "type": "pet_hatch",
+      "amount": 0,
+      "meta_json": "{\"petKey\":\"glow-moth\",\"rarity\":\"common\",\"affixes\":[\"careful\",\"plump\",\"mystic\",\"burrowing\"]}",
+      "created_at": "2026-04-26T12:20:33.636Z"
+    },
+    {
+      "id": 3,
+      "user_id": 777001,
+      "type": "arena_fight",
+      "amount": 38,
+      "meta_json": "{\"won\":true,\"ratingDelta\":16,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:33:28.638Z"
+    },
+    {
+      "id": 4,
+      "user_id": 777001,
+      "type": "arena_fight",
+      "amount": 38,
+      "meta_json": "{\"won\":true,\"ratingDelta\":16,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:33:28.641Z"
+    },
+    {
+      "id": 5,
+      "user_id": 777001,
+      "type": "arena_fight",
+      "amount": 38,
+      "meta_json": "{\"won\":true,\"ratingDelta\":16,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:33:28.644Z"
+    },
+    {
+      "id": 6,
+      "user_id": 777001,
+      "type": "arena_fight",
+      "amount": 39,
+      "meta_json": "{\"won\":true,\"ratingDelta\":15,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:33:28.645Z"
+    },
+    {
+      "id": 7,
+      "user_id": 777001,
+      "type": "arena_fight",
+      "amount": 39,
+      "meta_json": "{\"won\":true,\"ratingDelta\":15,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:33:28.647Z"
+    },
+    {
+      "id": 8,
+      "user_id": 777001,
+      "type": "arena_fight",
+      "amount": 39,
+      "meta_json": "{\"won\":true,\"ratingDelta\":15,\"entryType\":\"key\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:33:28.649Z"
+    },
+    {
+      "id": 9,
+      "user_id": 888001,
+      "type": "arena_fight",
+      "amount": 38,
+      "meta_json": "{\"won\":true,\"ratingDelta\":17,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"ArenaTester\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:34:20.880Z"
+    },
+    {
+      "id": 10,
+      "user_id": 888001,
+      "type": "arena_fight",
+      "amount": 38,
+      "meta_json": "{\"won\":true,\"ratingDelta\":16,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Грибник\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:34:20.883Z"
+    },
+    {
+      "id": 11,
+      "user_id": 888001,
+      "type": "arena_fight",
+      "amount": 38,
+      "meta_json": "{\"won\":true,\"ratingDelta\":17,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"ArenaTester\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:34:20.885Z"
+    },
+    {
+      "id": 12,
+      "user_id": 888001,
+      "type": "arena_fight",
+      "amount": 39,
+      "meta_json": "{\"won\":true,\"ratingDelta\":15,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Бета\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:34:20.886Z"
+    },
+    {
+      "id": 13,
+      "user_id": 888001,
+      "type": "arena_fight",
+      "amount": 39,
+      "meta_json": "{\"won\":true,\"ratingDelta\":15,\"entryType\":\"free\",\"league\":\"bronze\",\"opponent\":\"Бета\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:34:20.888Z"
+    },
+    {
+      "id": 14,
+      "user_id": 888001,
+      "type": "arena_fight",
+      "amount": 39,
+      "meta_json": "{\"won\":true,\"ratingDelta\":16,\"entryType\":\"key\",\"league\":\"bronze\",\"opponent\":\"ArenaTester\",\"rewardIsWithdrawable\":false}",
+      "created_at": "2026-04-27T10:34:20.890Z"
+    }
+  ],
+  "withdrawRequests": [],
+  "purchases": [],
+  "articles": [],
+  "channelMessages": {
+    "general": [],
+    "qa": [],
+    "game": []
+  },
+  "directMessages": [],
+  "userArena": {
+    "111222": {
+      "rating": 1000,
+      "fights": [],
+      "day": null,
+      "freeUsed": 0,
+      "extraUsed": 0,
+      "bestLeague": "bronze"
+    },
+    "424242": {
+      "rating": 1000,
+      "fights": [],
+      "day": null,
+      "freeUsed": 0,
+      "extraUsed": 0,
+      "bestLeague": "bronze"
+    },
+    "555666": {
+      "rating": 1000,
+      "fights": [],
+      "day": "2026-04-27",
+      "freeUsed": 0,
+      "extraUsed": 0,
+      "bestLeague": "bronze"
+    },
+    "777001": {
+      "rating": 1093,
+      "fights": [
+        {
+          "id": 1777286008638,
+          "won": true,
+          "entryType": "free",
+          "reward": 38,
+          "ratingDelta": 16,
+          "ratingBefore": 1000,
+          "ratingAfter": 1016,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 212,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 2: ArenaTester наносит 70 • крит.",
+            "Ответ Грибник: 10.",
+            "Ход 3: ArenaTester наносит 33."
+          ],
+          "createdAt": "2026-04-27T10:33:28.638Z"
+        },
+        {
+          "id": 1777286008641,
+          "won": true,
+          "entryType": "free",
+          "reward": 38,
+          "ratingDelta": 16,
+          "ratingBefore": 1016,
+          "ratingAfter": 1032,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 222,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: ArenaTester наносит 70 • крит.",
+            "Ответ Грибник: 10.",
+            "Ход 2: ArenaTester наносит 70 • крит."
+          ],
+          "createdAt": "2026-04-27T10:33:28.641Z"
+        },
+        {
+          "id": 1777286008644,
+          "won": true,
+          "entryType": "free",
+          "reward": 38,
+          "ratingDelta": 16,
+          "ratingBefore": 1032,
+          "ratingAfter": 1048,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 202,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 2: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 3: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 4: ArenaTester наносит 33."
+          ],
+          "createdAt": "2026-04-27T10:33:28.644Z"
+        },
+        {
+          "id": 1777286008645,
+          "won": true,
+          "entryType": "free",
+          "reward": 39,
+          "ratingDelta": 15,
+          "ratingBefore": 1048,
+          "ratingAfter": 1063,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 212,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 2: ArenaTester наносит 70 • крит.",
+            "Ответ Грибник: 10.",
+            "Ход 3: ArenaTester наносит 33."
+          ],
+          "createdAt": "2026-04-27T10:33:28.645Z"
+        },
+        {
+          "id": 1777286008647,
+          "won": true,
+          "entryType": "free",
+          "reward": 39,
+          "ratingDelta": 15,
+          "ratingBefore": 1063,
+          "ratingAfter": 1078,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 212,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 2: ArenaTester наносит 70 • крит.",
+            "Ответ Грибник: 10.",
+            "Ход 3: ArenaTester наносит 33."
+          ],
+          "createdAt": "2026-04-27T10:33:28.647Z"
+        },
+        {
+          "id": 1777286008649,
+          "won": true,
+          "entryType": "key",
+          "reward": 39,
+          "ratingDelta": 15,
+          "ratingBefore": 1078,
+          "ratingAfter": 1093,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 202,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 2: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 3: ArenaTester наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 4: ArenaTester наносит 33."
+          ],
+          "createdAt": "2026-04-27T10:33:28.649Z"
+        }
+      ],
+      "day": "2026-04-27",
+      "freeUsed": 5,
+      "extraUsed": 1,
+      "bestLeague": "bronze"
+    },
+    "888001": {
+      "rating": 1096,
+      "fights": [
+        {
+          "id": 1777286060880,
+          "won": true,
+          "entryType": "free",
+          "reward": 38,
+          "ratingDelta": 17,
+          "ratingBefore": 1000,
+          "ratingAfter": 1017,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "ArenaTester",
+            "rating": 1093,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 57,
+          "enemyHp": 0,
+          "log": [
+            "Ответ ArenaTester: 25.",
+            "Ход 3: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 4: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 5: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 6: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 7: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 8: Альфа наносит 28."
+          ],
+          "createdAt": "2026-04-27T10:34:20.880Z"
+        },
+        {
+          "id": 1777286060883,
+          "won": true,
+          "entryType": "free",
+          "reward": 38,
+          "ratingDelta": 16,
+          "ratingBefore": 1017,
+          "ratingAfter": 1033,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Грибник",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 183,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: Альфа наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 2: Альфа наносит 33.",
+            "Ответ Грибник: 29 • крит.",
+            "Ход 3: Альфа наносит 33.",
+            "Ответ Грибник: 10.",
+            "Ход 4: Альфа наносит 70 • крит."
+          ],
+          "createdAt": "2026-04-27T10:34:20.883Z"
+        },
+        {
+          "id": 1777286060885,
+          "won": true,
+          "entryType": "free",
+          "reward": 38,
+          "ratingDelta": 17,
+          "ratingBefore": 1033,
+          "ratingAfter": 1050,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "ArenaTester",
+            "rating": 1093,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 82,
+          "enemyHp": 0,
+          "log": [
+            "Ответ ArenaTester: 25.",
+            "Ход 2: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 3: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 4: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 5: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 6: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 7: Альфа наносит 65 • крит."
+          ],
+          "createdAt": "2026-04-27T10:34:20.885Z"
+        },
+        {
+          "id": 1777286060886,
+          "won": true,
+          "entryType": "free",
+          "reward": 39,
+          "ratingDelta": 15,
+          "ratingBefore": 1050,
+          "ratingAfter": 1065,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Бета",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 23,
+          "enemyHp": 0,
+          "log": [
+            "Ответ Бета: 25.",
+            "Ход 3: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 4: Альфа наносит 28.",
+            "Ответ Бета: 59 • крит.",
+            "Ход 5: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 6: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 7: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 8: Альфа наносит 28."
+          ],
+          "createdAt": "2026-04-27T10:34:20.886Z"
+        },
+        {
+          "id": 1777286060888,
+          "won": true,
+          "entryType": "free",
+          "reward": 39,
+          "ratingDelta": 15,
+          "ratingBefore": 1065,
+          "ratingAfter": 1080,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "Бета",
+            "rating": 1000,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 14,
+          "enemyHp": 0,
+          "log": [
+            "Ответ Бета: 59 • крит.",
+            "Ход 2: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 3: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 4: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 5: Альфа наносит 28.",
+            "Ответ Бета: 59 • крит.",
+            "Ход 6: Альфа наносит 28.",
+            "Ответ Бета: 25.",
+            "Ход 7: Альфа наносит 65 • крит."
+          ],
+          "createdAt": "2026-04-27T10:34:20.888Z"
+        },
+        {
+          "id": 1777286060890,
+          "won": true,
+          "entryType": "key",
+          "reward": 39,
+          "ratingDelta": 16,
+          "ratingBefore": 1080,
+          "ratingAfter": 1096,
+          "leagueKey": "bronze",
+          "leagueName": "Бронза",
+          "enemy": {
+            "name": "ArenaTester",
+            "rating": 1093,
+            "leagueName": "Бронза",
+            "isBot": false
+          },
+          "playerHp": 132,
+          "enemyHp": 0,
+          "log": [
+            "Ход 1: Альфа наносит 65 • крит.",
+            "Ответ ArenaTester: 25.",
+            "Ход 2: Альфа наносит 65 • крит.",
+            "Ответ ArenaTester: 25.",
+            "Ход 3: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 4: Альфа наносит 28.",
+            "Ответ ArenaTester: 25.",
+            "Ход 5: Альфа наносит 28."
+          ],
+          "createdAt": "2026-04-27T10:34:20.890Z"
+        }
+      ],
+      "day": "2026-04-27",
+      "freeUsed": 5,
+      "extraUsed": 1,
+      "bestLeague": "bronze"
+    },
+    "888002": {
+      "rating": 1000,
+      "fights": [],
+      "day": null,
+      "freeUsed": 0,
+      "extraUsed": 0,
+      "bestLeague": "bronze"
+    }
+  }
+}
